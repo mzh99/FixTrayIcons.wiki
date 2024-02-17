@@ -22,12 +22,19 @@ Running it interactively (**-aD**) will show you all of the potential Tray Icon 
 
 **Example Output:**
 \DriverStore\FileRepository\nv_dispi.inf_amd64_2fe7c165c5dd3267\Display.NvContainer\NVDisplay.Container.exe = Shown
+
 \DriverStore\FileRepository\nv_dispi.inf_amd64_493585427225c794\Display.NvContainer\NVDisplay.Container.exe = Shown
+
 \Microsoft OneDrive\OneDrive.exe = Shown
+
 \SecurityHealthSystray.exe = Shown
+
 \Steam\steam.exe = Hidden
+
 \Taskmgr.exe = Hidden
+
 \explorer.exe = Hidden
+
 \rundll32.exe = Hidden
 
 _Note that there may be multiple instances of the same .exe under different subkeys._
