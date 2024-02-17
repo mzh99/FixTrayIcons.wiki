@@ -16,9 +16,9 @@
 
 **-p**: Pause the console output when the program is done.
 
-You can also use forward slash as a flag prefix. /aD /nFilter /p
+You can also use forward slash as a flag prefix. `/aD /nFilter /p`
 
-Running it interactively (/aD) will show you all of the potential Tray Icon programs and their current Visibility status (Y=Shows/N=Hidden)
+Running it interactively (**/aD**) will show you all of the potential Tray Icon programs and their current Visibility status (Y=Shows/N=Hidden)
 
 **Example Output:**
 \DriverStore\FileRepository\nv_dispi.inf_amd64_2fe7c165c5dd3267\Display.NvContainer\NVDisplay.Container.exe = Y
@@ -32,4 +32,4 @@ Running it interactively (/aD) will show you all of the potential Tray Icon prog
 
 _Note that there may be multiple instances of the same .exe under different subkeys._
 
-Running with /aU will set all hidden Tray programs to show. A summary will be displayed at the end of the output.
+Running with **/aU** will set all hidden Tray programs to show. A summary will be displayed at the end of the output.
