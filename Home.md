@@ -17,7 +17,8 @@
 You can also use forward slash as a flag prefix. /aD /nFilter /p
 
 Running it interactively (/aD) will show you all of the potential Tray Icon programs and their current Visibility status (Y=Shows/N=Hidden)
-Example Output:
+
+**Example Output:**
 \DriverStore\FileRepository\nv_dispi.inf_amd64_2fe7c165c5dd3267\Display.NvContainer\NVDisplay.Container.exe = Y
 \DriverStore\FileRepository\nv_dispi.inf_amd64_493585427225c794\Display.NvContainer\NVDisplay.Container.exe = Y
 \Microsoft OneDrive\OneDrive.exe = Y
